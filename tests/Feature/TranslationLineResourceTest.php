@@ -47,7 +47,7 @@ it('overrides a line from the edit modal', function () {
 
     Livewire::test(ManageTranslationLines::class)
         ->callTableAction('edit', $line, data: ['text' => ['en' => '', 'pt_BR' => 'Tchau']])
-        ->assertHasNoTableActionErrors();
+        ->assertHasNoFormErrors();
 
     app()->forgetInstance('translator');
     app()->setLocale('pt_BR');
